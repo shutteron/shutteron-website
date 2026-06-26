@@ -91,7 +91,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(8,8,8,0.9),rgba(8,8,8,0.62)_42%,rgba(8,8,8,0.14)_74%,rgba(8,8,8,0.02))]" />
         <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0.58),transparent_24%,rgba(8,8,8,0.14)_58%,rgba(8,8,8,0.82))]" />
 
-        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-8 pt-24 sm:px-8 lg:pb-16">
+        <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-10 pt-24 sm:px-8 lg:pb-20">
           <div className="max-w-[56rem] [text-shadow:0_2px_24px_rgba(0,0,0,0.58)]">
             <p className="text-[11px] uppercase tracking-[0.24em] text-white/58 sm:text-xs sm:tracking-[0.36em]">
               Junichi Hirayama / Kumamoto
@@ -115,25 +115,17 @@ export default function Home() {
               </span>
             </h1>
             <p className="mt-6 max-w-[40rem] text-sm leading-7 text-white/76 sm:text-lg sm:leading-8">
-              瞬響 - shutter on - は、熊本を拠点に活動する写真家・ドローンパイロット 平山潤一の公式HPです。写真家として14年、人物撮影、企業撮影、プロフィール撮影、家族写真、スポーツ撮影に対応しています。
+              瞬響 - shutter on - は、熊本を拠点に活動する写真家・ドローンパイロット 平山潤一の公式HPです。企業・店舗、プロフィール、HP/SNS用素材、動画、ドローン撮影まで、目的に合わせて整えます。
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <CtaButton variant="light" />
               <Link
                 href="/works"
-                className="inline-flex min-h-14 items-center justify-center border border-white/28 px-5 py-4 text-sm font-medium tracking-[0.1em] text-white transition hover:border-white sm:px-6 sm:tracking-[0.14em]"
+                className="inline-flex min-h-14 w-full items-center justify-center border border-white/32 px-5 py-4 text-sm font-medium tracking-[0.1em] text-white transition hover:border-white sm:w-auto sm:px-6 sm:tracking-[0.14em]"
               >
                 用途別の作品を見る
               </Link>
             </div>
-          </div>
-
-          <div className="mt-9 grid gap-px bg-white/12 sm:grid-cols-3 lg:max-w-3xl">
-            {["写真家として14年", "熊本拠点", "二等無人航空機操縦士"].map((item) => (
-              <div key={item} className="bg-ink/72 px-4 py-3 text-xs tracking-[0.12em] text-white/70 sm:px-5 sm:py-4 sm:text-sm sm:tracking-[0.18em]">
-                {item}
-              </div>
-            ))}
           </div>
         </div>
       </section>

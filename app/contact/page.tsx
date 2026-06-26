@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 const mailtoHref =
-  "mailto:kamashi1072@gmail.com?subject=%E6%92%AE%E5%BD%B1%E7%9B%B8%E8%AB%87%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B";
+  "mailto:jun1093.photo@gmail.com?subject=%E6%92%AE%E5%BD%B1%E7%9B%B8%E8%AB%87%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B";
 
 const shootingOptions = [
   "企業、店舗撮影",
@@ -87,7 +87,7 @@ export default function ContactPage() {
               >
                 メールで相談する
               </a>
-              <p className="mt-3 text-xs leading-6 text-ink/46">宛先: kamashi1072@gmail.com</p>
+              <p className="mt-3 text-xs leading-6 text-ink/46">宛先: jun1093.photo@gmail.com</p>
             </div>
           </aside>
 
