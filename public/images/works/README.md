@@ -7,4 +7,13 @@
 - 企業撮影、店舗撮影、プロフィール撮影、ドローン撮影の代表カット
 - 一覧用のサムネイルと詳細表示用の大きな写真
 
-ファイル名は `works-001.jpg` のように連番にすると管理しやすくなります。
+現在の作品事例ページは、カテゴリ別フォルダから画像を読み込みます。追加する写真は以下の各フォルダに配置してください。
+
+- `public/images/business/`
+- `public/images/portrait/`
+- `public/images/materials/`
+- `public/images/drone/`
+- `public/images/family/`
+- `public/images/sports/`
+
+ファイル名は `business-01.jpg` から `business-05.jpg` のように、カテゴリ名と連番で管理してください。

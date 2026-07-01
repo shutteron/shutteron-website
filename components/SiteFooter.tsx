@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Instagram } from "lucide-react";
+
+const instagramUrl = "https://www.instagram.com/shutteron_photo/";
 
 export function SiteFooter() {
   return (
@@ -26,7 +28,18 @@ export function SiteFooter() {
         </div>
         <div className="mt-10 flex flex-col gap-5 text-sm text-white/52 sm:flex-row sm:items-center sm:justify-between">
           <p>瞬響 - shutter on -</p>
-          <p>Kumamoto photo / movie / drone shooting</p>
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <a
+              href={instagramUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 transition hover:text-white"
+            >
+              <Instagram aria-hidden="true" className="h-4 w-4" strokeWidth={1.5} />
+              Instagram
+            </a>
+            <p>Kumamoto photo / movie / drone shooting</p>
+          </div>
         </div>
       </section>
     </footer>

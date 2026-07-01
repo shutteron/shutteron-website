@@ -1,7 +1,10 @@
 import Image from "next/image";
 import type { Metadata } from "next";
+import { Instagram } from "lucide-react";
 import { PageIntro } from "@/components/PageIntro";
 import { CtaButton } from "@/components/CtaButton";
+
+const instagramUrl = "https://www.instagram.com/shutteron_photo/";
 
 export const metadata: Metadata = {
   title: "プロフィール",
@@ -82,7 +85,18 @@ export default function ProfilePage() {
                 </div>
               ))}
             </dl>
-            <div className="mt-10">
+            <div className="mt-8">
+              <a
+                href={instagramUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-12 items-center gap-3 border border-ink/15 px-5 py-3 text-sm font-medium tracking-[0.1em] text-ink/62 transition hover:border-ink hover:text-ink"
+              >
+                <Instagram aria-hidden="true" className="h-4 w-4" strokeWidth={1.5} />
+                Instagram
+              </a>
+            </div>
+            <div className="mt-6">
               <CtaButton />
             </div>
           </div>

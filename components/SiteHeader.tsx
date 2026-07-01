@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Camera, Menu } from "lucide-react";
+import { Camera, Instagram, Menu } from "lucide-react";
 
 const navigation = [
   { href: "/", label: "トップ" },
@@ -9,6 +9,8 @@ const navigation = [
   { href: "/profile", label: "プロフィール" },
   { href: "/contact", label: "お問い合わせ" },
 ];
+
+const instagramUrl = "https://www.instagram.com/shutteron_photo/";
 
 export function SiteHeader() {
   return (
@@ -35,6 +37,15 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
+          <a
+            href={instagramUrl}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Instagramを開く"
+            className="grid h-10 w-10 place-items-center border border-white/20 text-white/70 transition hover:border-white/50 hover:text-white"
+          >
+            <Instagram aria-hidden="true" className="h-4 w-4" strokeWidth={1.5} />
+          </a>
           <Link
             href="/contact"
             className="hidden border border-white px-4 py-2 text-xs font-medium tracking-[0.16em] transition hover:bg-white hover:text-ink sm:inline-flex"
@@ -66,6 +77,15 @@ export function SiteHeader() {
               >
                 撮影の相談をする
               </Link>
+              <a
+                href={instagramUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-3 flex min-h-12 items-center justify-center gap-3 border border-white/18 px-5 py-3 text-sm tracking-[0.12em] text-white/72"
+              >
+                <Instagram aria-hidden="true" className="h-4 w-4" strokeWidth={1.5} />
+                Instagram
+              </a>
             </nav>
           </details>
         </div>
